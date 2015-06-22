@@ -1,4 +1,4 @@
-#How to configure GitBash on a Windows machine
+###How to configure GitBash on a Windows machine
 
 1. __Download__ Git Bash from [here](https://msysgit.github.io).
 
