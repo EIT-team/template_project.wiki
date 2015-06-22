@@ -1,9 +1,12 @@
 #How to configure GitBash on a Windows machine
 
 1. __Download__ Git Bash from [here](https://msysgit.github.io).
-2. __Install__ Git Bash leaving all default options.
-3. __Open__ Git Bash.
-4. Let's __create a new repo__ to test git works and do some further configuration:
+
+1. __Install__ Git Bash leaving all default options.
+
+1. __Open__ Git Bash.
+
+1. Let's __create a new repo__ to test git works and do some further configuration:
  * Create and initialise new repo in a new folder:
  
  ```
@@ -40,7 +43,7 @@ git remote add origin git@github.com:raquel-ucl/planets.git
 git push -u origin master
  ```
 
-5. Let's configure a new SSH key so that you are not prompted for user/pass details every time you push.
+1. Let's configure a new SSH key so that you are not prompted for user/pass details every time you push.
  * Confirm the file ```~/.ssh/id_rsa.pub``` doesn't exist already.
  * Some customised instructions inspired by [this GitHub site](https://help.github.com/articles/generating-ssh-keys/).
  ```
@@ -53,12 +56,12 @@ git push -u origin master
  ```
   * At this point, you should have your SSH key saved in your clipboard.
 
-6. Log in [GitHub](https://github.com) and follow the following steps:
+1. Log in [GitHub](https://github.com) and follow the following steps:
  * On the top right corner, click on your avatar and select _Settings_.
  * On the left menu, choose _SSH Keys_. 
  * Click on the _Add SSH Key_ button, give it a name (e.g. EIT Win7 PC) and paste the key (contents on your clipboard) and click the _Add key_ button.
 
-7. Go back to Git Bash to test this has worked:
+1. Go back to Git Bash to test this has worked:
  * Check ``` ssh -T git@github.com ``` returns ```Hi <username>! You've successfully authenticated, but GitHub does not provide shell access.```
  * Try to push now with ```git push```, it shouldn't ask for user/password details anymore, as long as you are using the SSH remote URL (i.e. the one starting with git@github). It might ask to add the RSA host key to the list of known hosts, but only the first time. Reply yes.
 
