@@ -1,1 +1,1 @@
-How to configure GitBash in a Windows machine.
+#How to configure GitBash on a Windows machine
