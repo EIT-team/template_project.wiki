@@ -46,6 +46,7 @@ So you should be executing in your terminal something like this:
 git remote add origin git@github.com:raquel-ucl/planets.git
 git push -u origin master
  ```
+ Note git push won't work until the SSH keys are configured (following section). If it's a public repository, you can use the HTTPS remote instead and choose not to configure your SSH keys.
 
 1. Let's configure a new SSH key so that you are not prompted for user/pass details every time you push.
  * Confirm the file ```~/.ssh/id_rsa.pub``` doesn't exist already.
