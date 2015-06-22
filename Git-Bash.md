@@ -23,6 +23,10 @@
  git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe ' -multiInst -notabba-nosession -noPlugin"
  git config --global push.default simple
  ```
+ If you are going to use version control on MatLab, configure this too:
+ ```
+ git config --global core.autocrlf false
+ ```
  
  * Let's __commit__ a file to the repo and check all is good.
 
