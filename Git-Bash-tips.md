@@ -7,6 +7,34 @@
  ```
 PROMPT_COMMAND='history -a'
 ```
+
+An example _.bash_profile_ from Jimmys PC is here:
+
+```
+#!/bin/sh
+
+### KEEP HISTORY AFTER CLOSING WINDOW
+### NOTE GITBASH ONLY SAVES HISTORY WHEN TYPING "exit" 
+### IN THE COMMAND LINE TO EXIT GITBASH
+
+PROMPT_COMMAND='history -a'
+
+
+### ALIASES
+
+alias ls="ls --color"
+alias ll="ls --color -lhtra"
+alias la="ls --color -a"
+alias vim="vim -y"
+alias nano="nano -w"
+alias notepad="'C:\Program Files (x86)\Notepad++\notepad++.exe'"
+
+```
+
+
+
+
+
  Note: Make sure you make this changes without Windows line endings. If you have used notepad, for example, which by default inserts those line endings, you can convert your bash_profile with ```dos2unix .bash_profile```.
 
  * Also, a ___.gitconfig___ file may come in handy for git aliases (i.e. typing ```git st``` instead of ```git status``` or ```git push``` instead of ```git push origin master```), preventing git from always asking for your username, opening notepad++ automatically when you commit something without a message, etc. Here is an example _.gitconfig_:
