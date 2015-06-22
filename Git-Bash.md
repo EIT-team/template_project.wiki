@@ -28,7 +28,7 @@
 
  ```
  echo "List of planets:" > planets.txt
- git add.
+ git add .
  git status
  git commit #Should prompt you with Notepad++ to insert new commit message.
  git log #Should show your author and email as you configured them in previous step
