@@ -10,8 +10,8 @@
  * Create and initialise new repo in a new folder:
  
  ```
- mkdir -p ~/workspace/planets
- cd ~/workspace/planets
+ mkdir -p ~/workspace/gitbashtest
+ cd ~/workspace/gitbashtest
  git init
  ```
  
@@ -31,7 +31,7 @@
  * Let's __commit__ a file to the repo and check all is good.
 
  ```
- echo "List of planets:" > planets.txt
+ echo "Testing Git Bash..." > test.txt
  git add .
  git status
  git commit #Should prompt you with Notepad++ to insert new commit message.
@@ -69,6 +69,12 @@ git push -u origin master
 1. Go back to Git Bash to test this has worked:
  * Check ``` ssh -T git@github.com ``` returns ```Hi <username>! You've successfully authenticated, but GitHub does not provide shell access.```
  * Try to push now with ```git push```, it shouldn't ask for user/password details anymore, as long as you are using the SSH remote URL (i.e. the one starting with git@github). It might ask to add the RSA host key to the list of known hosts, but only the first time. Reply yes.
+
+1. Clean up:
+ * Remove test repo: ```rm -rf ~/workspace/gitbashtest```
+ * Remove repo from GitHub: go to the repository you have just created -> Settings -> Danger Zone -> Delete this repository. Follow instructions to delete it.
+
+
 
 
 
