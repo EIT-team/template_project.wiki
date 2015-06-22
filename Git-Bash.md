@@ -2,7 +2,7 @@
 
 1. __Download__ Git Bash from [here](https://msysgit.github.io).
 
-1. __Install__ Git Bash leaving all default options.
+1. __Install__ Git Bash leaving all default options except the line endings one so that Windows line endings are converted to Linux.
 
 1. __Open__ Git Bash.
 
