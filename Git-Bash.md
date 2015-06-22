@@ -1,1 +1,68 @@
 #How to configure GitBash on a Windows machine
+
+1. __Download__ Git Bash from [here](https://msysgit.github.io).
+2. __Install__ Git Bash leaving all default options.
+3. __Open__ Git Bash.
+4. Let's __create a new repo__ to test git works and do some further configuration:
+ * Create and initialise new repo in a new folder:
+ 
+ ```
+ mkdir -p ~/workspace/planets
+ cd ~/workspace/planets
+ git init
+ ```
+ 
+ * __Configure__ your user name and email so that git knows who you are. Also configure your preferred editor (let's assume it's Notepad++) as default git editor for commits/merge/revert/etc. 
+ 
+ ```
+ git config --global user.name "Raquel Alegre"
+ git config --global user.email "r.alegre@ucl.ac.uk" #It doesn't need to be your GitHub email
+ git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe ' -multiInst -notabba-nosession -noPlugin"
+ git config --global push.default simple
+ ```
+ 
+ * Let's __commit__ a file to the repo and check all is good.
+
+ ```
+ echo "List of planets:" > planets.txt
+ git add.
+ git status
+ git commit #Should prompt you with Notepad++ to insert new commit message.
+ git log #Should show your author and email as you configured them in previous step
+ ```
+
+ * Go to [GitHub](https://github.com) and __create a new repository__ (top right + button, then _New repository_). Name it planets, add short description, make it public and don't choose the README option. Click _Create Repository_.
+ 
+ * Copy and paste in your terminal the given commands for the option "…or push an existing repository from the command line". __Make sure you have chosen the SSH option (not HTTPS)__ so that your repo starts with ```git@github```. This will be important later on when we configure your SSH Keys. The clue is on the name ;)
+So you should be executing in your terminal something like this:
+ ```
+git remote add origin git@github.com:raquel-ucl/planets.git
+git push -u origin master
+ ```
+
+5. Let's configure a new SSH key so that you are not prompted for user/pass details every time you push.
+ * Confirm the file ```~/.ssh/id_rsa.pub``` doesn't exist already.
+ * Some customised instructions inspired by [this GitHub site](https://help.github.com/articles/generating-ssh-keys/).
+ ```
+ ssh-keygen -t rsa -b 4096 -C "r.alegre@ucl.ac.uk"
+  #Press ENTER when prompted for file to save the key 
+  #Insert any passphrase you like
+ eval "$(ssh-agent -s)"
+ ssh-add ~/.ssh/id_rsa
+ clip < ~/.ssh/id_rsa.pub
+ ```
+  * At this point, you should have your SSH key saved in your clipboard.
+
+6. Log in [GitHub](https://github.com) and follow the following steps:
+ * On the top right corner, click on your avatar and select _Settings_.
+ * On the left menu, choose _SSH Keys_. 
+ * Click on the _Add SSH Key_ button, give it a name (e.g. EIT Win7 PC) and paste the key (contents on your clipboard) and click the _Add key_ button.
+
+7. Go back to Git Bash to test this has worked:
+ * Check ``` ssh -T git@github.com ``` returns ```Hi <username>! You've successfully authenticated, but GitHub does not provide shell access.```
+ * Try to push now with ```git push```, it shouldn't ask for user/password details anymore, as long as you are using the SSH remote URL (i.e. the one starting with git@github). It might ask to add the RSA host key to the list of known hosts, but only the first time. Reply yes.
+
+
+
+
+ 
