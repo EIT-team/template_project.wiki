@@ -2,7 +2,9 @@
 
 1. __Download__ Git Bash from [here](https://msysgit.github.io).
 
-1. __Install__ Git Bash leaving all default options except the line endings one so that Windows line endings are converted to Linux.
+1. __Install__ Git Bash:
+ * Choose "Checkout as is, commit as is". 
+ * Choose "Use Git from the Windows Command Prompt".
 
 1. __Open__ Git Bash.
 
