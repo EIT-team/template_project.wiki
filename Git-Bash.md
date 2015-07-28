@@ -71,10 +71,19 @@ git push -u origin master
 1. Go back to __Git Bash__ to __test__ this has worked:
  * Check ``` ssh -T git@github.com ``` returns ```Hi <username>! You've successfully authenticated, but GitHub does not provide shell access.```
  * Try to __push now__ with ```git push```, it shouldn't ask for user/password details anymore, as long as you are using the SSH remote URL (i.e. the one starting with git@github). It might ask to add the RSA host key to the list of known hosts, but only the first time. Reply yes.
+ * NOTE: To make sure your repository remote is properly configured with SSH access, you can check with:
+  ```git remote -v```
+ If it lists a remote that starts with "https://", then you need to change that to use the SSH url, for example:
+ ```git remote set-url origin  git@github.com:EIT-team/ScouseTom.git ```
+ Check again with ```git remote -v``` to make sure the origin's URL has been set up properly.
 
 1. __Clean up__:
  * Remove test repo: ```rm -rf ~/workspace/gitbashtest```
  * Remove repo from GitHub: go to the repository you have just created -> Settings -> Danger Zone -> Delete this repository. Follow instructions to delete it.
+
+1. Optionally, install a version control GUI tool like SourceTree. Get it [here](https://www.sourcetreeapp.com/download/). It should automatically use your SSH keys with no extra configuration.
+
+
 
 
 
