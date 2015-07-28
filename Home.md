@@ -2,7 +2,7 @@ This wiki gives some guidelines to __set up version control__ for the EIT compon
 
 * Please follow [these instructions](https://github.com/EIT-team/template_project/wiki/How-To-Version-Control-EIT-Components) __if you are developing source code for one of the EIT components and there isn't a git repository configured for it yet__.
 
-* [Here](https://github.com/EIT-team/template_project/wiki/Version-Control-Windows-Configuration) are some instructions on how to set up __Git Bash__ with __ConEmu__ (SSH keys, preferred commit editor, etc.) on a __Windows__ machine.
+* [Here](https://github.com/EIT-team/template_project/wiki/Version-Control---Windows-Configuration) are some instructions on how to set up __Git Bash__ with __ConEmu__ (SSH keys, preferred commit editor, etc.) on a __Windows__ machine.
 
 * Some additional tips and tricks on [Git Bash configuration](https://github.com/EIT-team/template_project/wiki/Git-Bash-tips).
 
