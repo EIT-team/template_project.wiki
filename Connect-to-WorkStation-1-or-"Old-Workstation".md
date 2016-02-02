@@ -45,4 +45,22 @@ Open [VNC Viewer](https://www.realvnc.com/download/viewer/), and enter ``localho
 ### Change default programs
 By default the terminal and file explorer programs dont work correctly. Change them through Applications Menu > Settings > Preferred Applications. Then on the utilities tab change **File Manager** to *Nautilus* and **Terminal Emulator** to *Xfce Terminal* or *X terminal*
 
+### Fix Terminal Editor
+By default the Terminal has some annoying things like missing tab completion. A fix for that was found [here](https://stackoverflow.com/questions/23418831/command-line-auto-complete-tab-key-not-work-in-terminal-for-ubuntu/29771309#29771309?newreg=a539c3b2ea61469e96c04097f09532f6)
+
+add the following lines to your ``.bashrc``, this should make tab completion work with ctr+tab 
+
+``` 
+if [ -f /etc/bash_completion ]; then
+    . /etc/bash_completion
+fi
+```
+
+now lets make tab autocomplete work with tab. open ``~/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-keyboard-shortcuts.xml`` and change the line 
+
+``` <property name="&lt;Super&gt;Tab" type="string" value="switch_window_key"/> ```
+to 
+``` <property name="&lt;Super&gt;Tab" type="empty"/>```
+
+Kill your session and open it again, and enjoy a normal terminal!
 
