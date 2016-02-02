@@ -58,9 +58,13 @@ fi
 
 now lets make tab autocomplete work with tab. open ``~/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-keyboard-shortcuts.xml`` and change the line 
 
-``` <property name="&lt;Super&gt;Tab" type="string" value="switch_window_key"/> ```
+``` 
+<property name="&lt;Super&gt;Tab" type="string" value="switch_window_key"/>
+ ```
 to 
-``` <property name="&lt;Super&gt;Tab" type="empty"/>```
+``` 
+<property name="&lt;Super&gt;Tab" type="empty"/>
+```
 
 Kill your session and open it again, and enjoy a normal terminal!
 
