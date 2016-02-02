@@ -1,0 +1,48 @@
+### Setup Putty
+
+Create a SSH session in [Putty] (http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) (or installed through [ninite](www.ninite.com) 
+```
+Hostname: 128.40.160.22
+Port: 22
+```
+All commands shown are entered through this putty session.
+
+### Create user account
+Login into the admin account ``eit`` and make a new account with name _newuser_ based on [this](https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-an-ubuntu-14-04-vps)
+```
+sudo adduser newuser
+```
+set password for this user, and leave all other fields empty if you want
+
+### Login to the new account and setup VNC
+Logout of the admin account by closing the Putty session. Load the putty session again but login to _newuser_. 
+
+Create a VNC session on an unused port, we will use 12 in this example ``vncserver :12``. if this is your first time running vnc then you will have to set a password for future connections - *MAKE THIS MEMORABLE!*
+
+If this works you should get output like:
+
+``` 
+New 'X' desktop is eit-Precision-T7600:12
+
+Starting applications specified in /home/james/.vnc/xstartup
+Log file is /home/james/.vnc/eit-Precision-T7600:12.log
+```
+
+### Editing VNC settings 
+
+By default the vnc config is broken, so you need to change the file ``~/.vnc/xstartup``. If you are feeling brave you can do this in vim `` vim ~/.vnc/xstartup``. The only two lines you need are:
+```
+xrdb $HOME/.Xresources
+startxfce4 &
+```
+Comment out all other lines. 
+
+### Reload VNC and open VNC viewer
+You need to restart the VNC session to use the new settings so kill the process ``vncserver -kill :12`` and open it again (here shown with bigger desktop size) ``vncserver :12 -geometry 1600x900`` 
+
+Open [VNC Viewer](https://www.realvnc.com/download/viewer/), and enter ``localhost:12`` as the address. Hit *connect* and enter the password you set earlier. This should be it. Hooray!
+
+### Change default programs
+By default the terminal and file explorer programs dont work correctly. Change them through Applications Menu > Settings > Preferred Applications. Then on the utilities tab change **File Manager** to *Nautilus* and **Terminal Emulator** to *Xfce Terminal* or *X terminal*
+
+
