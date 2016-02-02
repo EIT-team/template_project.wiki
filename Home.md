@@ -8,4 +8,7 @@ This wiki gives some guidelines to __set up version control__ for the EIT compon
 
 * [Here](https://github.com/EIT-team/template_project/wiki/Training-Materials) you can find links to some RSD's __training materials__ on Git and Further Git, if you want to learn more about it.
 
+* [Here](https://github.com/EIT-team/template_project/wiki/Connect-to-WorkStation-1-or-%22Old-Workstation%22) is a setup guide for connecting to workstation 1
+
+
 This site is _under constructions_. More stuff will be added as required.
