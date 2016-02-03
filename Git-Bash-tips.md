@@ -30,7 +30,7 @@ alias notepad="'C:\Program Files (x86)\Notepad++\notepad++.exe'"
 
  __Note__: Make sure you make this changes without Windows line endings. If you have used notepad, for example, which by default inserts those line endings, you can convert your bash_profile with ```dos2unix .bash_profile```.
 
- * Also, a ___.gitconfig___ file may come in handy for git aliases (i.e. typing ```git st``` instead of ```git status``` or ```git push``` instead of ```git push origin master```), preventing git from always asking for your username, opening notepad++ automatically when you commit something without a message, etc. Here is an example _.gitconfig_:
+ * Also, a ___.gitconfig___ file may come in handy for git aliases (i.e. typing ```git st``` instead of ```git status``` or ```git push``` instead of ```git push origin master```), preventing git from always asking for your username, opening notepad++ automatically when you commit something without a message, etc. Here is an example _.gitconfig_ **THIS IS FOR WINDOWS ONLY! IN LINUX CHANGE THE LINE AUTOCLRF TO FALSE**:
  
  ```
 # set your user tokens as environment variables, such as ~/.secrets
