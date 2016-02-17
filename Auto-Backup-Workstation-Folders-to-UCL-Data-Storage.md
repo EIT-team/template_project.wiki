@@ -25,7 +25,7 @@ UCL Access guide: https://www.ucl.ac.uk/isd/services/research-it/research-data/s
 
 # Adding workstations folders to be backed up
 
-Workstation folders can be set to automatically backup to the UCL Research Data Storage account. This is currently set to happen at 11pm every day.
+Workstation folders can be set to automatically cloned to the UCL Research Data Storage account. This is currently set to happen at 11pm every day.
 
 To add a folder to be backed up, edit the file '_/home/eit/data-backup-scripts/folders-to-backup.txt_'
 
@@ -35,7 +35,7 @@ _/home/tom /Workstation-backup/Tom-home-folder/_
 
 will back up the data in _/home/tom_ (**note no '/' at the end**) on the workstation, to the folder _/Workstation-backup/Tom-home-folder/_ (**note there IS a '/' at the end**) on the Research Data server.  
 
-**N.B.** If you delete a file on the workstation, the backup will also be deleted!
+**N.B.** If you delete a file on the workstation, the backup will also be deleted! If you want to keep a separate copy of data somewhere, you should upload it separately using CoreFTP etc.
 
 
 
