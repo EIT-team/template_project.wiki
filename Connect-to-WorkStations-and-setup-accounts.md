@@ -1,6 +1,6 @@
 ### Setup Putty
 
-Create a SSH session in [Putty] (http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) (or installed through [ninite](www.ninite.com)) 
+Create a SSH session in [Putty] (http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) (or installed through [ninite](http://www.ninite.com)) 
 for "old" workstation or workstation 1 (Ania's desk):
 ```
 Hostname: 128.40.160.22
