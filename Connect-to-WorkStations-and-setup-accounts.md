@@ -40,9 +40,11 @@ Log file is /home/james/.vnc/eit-Precision-T7600:12.log
 
 Add a new forwarded port in the Putty Configuration menu under `Connection --> SSH --> Tunnels`. 
 
-Enter the source port number: e.g. 12
+Enter the source port number: `59__`, where __ is the port number. In this example: `5912`. 
 
-Enter the destination in the format "host.name.port", where __ is the port number: `L59__.128.40.160.112:59__`. In this example: `L5912.128.40.160.112:5912`.
+Enter the destination in the format "hostname:port", where __ is the port number: `L59__.128.40.160.112:59__`. In this example: `128.40.160.112:5912`.
+
+Save the added port.
 
 ### Editing VNC settings - Old workstation only
 
