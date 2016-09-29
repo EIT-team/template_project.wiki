@@ -36,6 +36,14 @@ Starting applications specified in /home/james/.vnc/xstartup
 Log file is /home/james/.vnc/eit-Precision-T7600:12.log
 ```
 
+### Setup VNC tunnelling in Putty
+
+Add a new forwarded port in the Putty Configuration menu under `Connection --> SSH --> Tunnels`. 
+
+Enter the source port number: e.g. 12
+
+Enter the destination in the format "host.name.port", where __ is the port number: `L59__.128.40.160.112:59__`. In this example: `L5912.128.40.160.112:5912`.
+
 ### Editing VNC settings - Old workstation only
 
 By default the vnc config is broken, so you need to change the file ``~/.vnc/xstartup``. If you are feeling brave you can do this in vim `` vim ~/.vnc/xstartup``. The only two lines you need are:
