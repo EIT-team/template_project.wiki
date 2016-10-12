@@ -42,7 +42,7 @@ Add a new forwarded port in the Putty Configuration menu under `Connection --> S
 
 Enter the source port number: `59__`, where __ is the port number. In this example: `5912`. 
 
-Enter the destination in the format "hostname:port", where __ is the port number: `L59__.128.40.160.112:59__`. In this example: `128.40.160.112:5912`.
+Enter the destination in the format "hostname:port", where __ is the port number: `localhost:59_`. In this example: `localhost:5912`.
 
 Save the added port.
 
