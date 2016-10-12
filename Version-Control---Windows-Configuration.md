@@ -3,8 +3,9 @@
 1. __Download__ Git Bash from [here](https://msysgit.github.io).
 
 1. __Install__ Git Bash:
- * Choose "Checkout as is, commit as is". 
  * Choose "Use Git from the Windows Command Prompt".
+ * Choose "Checkout Windows Style".
+ * Choose "MinTTY"
 
 1. __Open__ Git Bash.
 
