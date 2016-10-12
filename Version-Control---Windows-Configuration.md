@@ -62,8 +62,6 @@ git push -u origin master
  ssh-add ~/.ssh/id_rsa
  notepad ~/.ssh/id_rsa.pub
  ```
-#copy and paste the key from notepad
-
   * At this point, you should have your __SSH keys saved in your clipboard__.
 
 1. __Log in [GitHub](https://github.com)__ and follow the following steps:
