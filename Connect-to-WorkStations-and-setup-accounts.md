@@ -46,6 +46,9 @@ Enter the destination in the format "hostname:port", where __ is the port number
 
 Save the added port.
 
+### Killing vnc sessions
+If your vnc session crashes, or for some reason stops working, it can be terminated by ''vncserver -kill :**port**'' where **port** is the port number to kill.
+
 ### Editing VNC settings - Old workstation only
 
 By default the vnc config is broken, so you need to change the file ``~/.vnc/xstartup``. If you are feeling brave you can do this in vim `` vim ~/.vnc/xstartup``. The only two lines you need are:
