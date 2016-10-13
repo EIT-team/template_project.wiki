@@ -47,7 +47,11 @@ Enter the destination in the format "hostname:port", where __ is the port number
 Save the added port.
 
 ### Killing vnc sessions
-If your vnc session crashes, or for some reason stops working, it can be terminated by ''vncserver -kill :**port**'' where **port** is the port number to kill.
+If your vnc session crashes, or for some reason stops working, it can be terminated by ``vncserver -kill :**port**`` where **port** is the port number to kill.
+
+If you are not sure what vncservers you have running, this command _should_ show list ports which are currently being used with the username:
+
+```ps -ef | greo -oP "Xvnc :[0-9]*.*\0"```
 
 ### Editing VNC settings - Old workstation only
 
