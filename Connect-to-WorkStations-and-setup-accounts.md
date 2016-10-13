@@ -51,7 +51,7 @@ If your vnc session crashes, or for some reason stops working, it can be termina
 
 If you are not sure what vncservers you have running, this command _should_ show list ports which are currently being used with the username:
 
-```ps -ef | grep -oP "Xvnc :[0-9]*.*\0"```
+```ps -ef | grep -oP "Xvnc :[0-9]*.*\)"```
 
 ### Editing VNC settings - Old workstation only
 
