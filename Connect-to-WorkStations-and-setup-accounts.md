@@ -49,7 +49,7 @@ Save the added port.
 ### Killing vnc sessions
 If your vnc session crashes, or for some reason stops working, it can be terminated by ``vncserver -kill :port`` where **port** is the port number to kill.
 
-If you are not sure what vncservers you have running, this command _should_ show list ports which are currently being used with the username:
+If you are not sure what vncservers you have running, this command _should_ show ports which are currently being used and the user who started it:
 
 ```ps -ef | grep -oP "Xvnc :[0-9]*.*\)"```
 
