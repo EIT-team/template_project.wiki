@@ -18,8 +18,9 @@ All commands shown are entered through this putty session.
 ### Create user account
 Login into the admin account ``eit`` (ask a grown up for the admin account password) and make a new account with name _newuser_ based on [this](https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-an-ubuntu-14-04-vps)
 ```
-sudo adduser newuser
+sudo useradd newuser
 ```
+this was previosly adduser but that creates problems with tab and uparrow
 set password for this user, and leave all other fields empty if you want
 
 ### Login to the new account and setup VNC
