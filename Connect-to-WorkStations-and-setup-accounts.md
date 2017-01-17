@@ -20,7 +20,9 @@ Login into the admin account ``eit`` (ask a grown up for the admin account passw
 ```
 sudo useradd newuser
 ```
-this was previosly adduser but that creates problems with tab and uparrow
+N.B this was previously `adduser` but that creates problems with tab and uparrow etc.!
+
+
 set password for this user, and leave all other fields empty if you want
 
 ### Login to the new account and setup VNC
@@ -70,6 +72,14 @@ Open [VNC Viewer](https://www.realvnc.com/download/viewer/), and enter ``localho
 
 ### Change default programs - old workstation only
 By default the terminal and file explorer programs dont work correctly. Change them through Applications Menu > Settings > Preferred Applications. Then on the utilities tab change **File Manager** to *Nautilus* and **Terminal Emulator** to *Xfce Terminal* or *X terminal*
+
+### Terminal up and down arrows not working!?
+Getting `^[[A`, `^[[B`, `^[[C` or `^[[D`? This is caused by using `useradd` command which doesnt even setup bash correctly. Thanks to a fix [here](https://askubuntu.com/questions/325807/arrow-keys-tab-complete-not-working?newreg=b596364f2933494eaac75c0123f151eb)
+
+```
+sudo chsh -s /bin/bash <username>
+```
+
 
 ### Fix Terminal Editor - old workstation only
 By default the Terminal has some annoying things like missing tab completion. A fix for that was found [here](https://stackoverflow.com/questions/23418831/command-line-auto-complete-tab-key-not-work-in-terminal-for-ubuntu/29771309#29771309?newreg=a539c3b2ea61469e96c04097f09532f6)
