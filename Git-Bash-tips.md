@@ -30,6 +30,32 @@ alias notepad="'C:\Program Files (x86)\Notepad++\notepad++.exe'"
 
  __Note__: Make sure you make this changes without Windows line endings. If you have used notepad, for example, which by default inserts those line endings, you can convert your bash_profile with ```dos2unix .bash_profile```.
 
+* Add a `.bashrc` file. This isnt automatically read when using gitbash, so create it and then add this to your `.bash_profile` from [here](https://github.com/git-for-windows/git/issues/191):
+
+```
+if [ -f ~/.bashrc ]; then . ~/.bashrc; fi
+```
+
+* Infinite history with timestamps. Add the following to your `.bashrc` from [here](https://stackoverflow.com/questions/9457233/unlimited-bash-history)
+```
+# Eternal bash history.
+# ---------------------
+# Undocumented feature which sets the size to "unlimited".
+# http://stackoverflow.com/questions/9457233/unlimited-bash-history
+export HISTFILESIZE=
+export HISTSIZE=
+export HISTTIMEFORMAT="[%F %T] "
+# Change the file location because certain bash sessions truncate .bash_history file upon close.
+# http://superuser.com/questions/575479/bash-history-truncated-to-500-lines-on-each-login
+export HISTFILE=~/.bash_eternal_history
+# Force prompt to write history after every command.
+# http://superuser.com/questions/20900/bash-history-loss
+PROMPT_COMMAND="history -a; $PROMPT_COMMAND"
+```
+
+
+
+
  * Also, a ___.gitconfig___ file may come in handy for git aliases (i.e. typing ```git st``` instead of ```git status``` or ```git push``` instead of ```git push origin master```), preventing git from always asking for your username, opening notepad++ automatically when you commit something without a message, etc. Here is an example _.gitconfig_ **THIS IS FOR WINDOWS ONLY! IN LINUX CHANGE THE LINE AUTOCLRF TO FALSE**:
  
  ```
