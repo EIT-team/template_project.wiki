@@ -23,7 +23,7 @@
  ```
  git config --global user.name "Raquel Alegre"
  git config --global user.email "r.alegre@ucl.ac.uk" #It doesn't need to be your GitHub email
- git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe ' -multiInst -notabba -nosession -noPlugin"
+ git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -notabba -nosession -noPlugin"
  git config --global push.default simple
  ```
  If you are going to use version control on MatLab, configure this too:
