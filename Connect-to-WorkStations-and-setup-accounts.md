@@ -20,7 +20,7 @@ Login into the admin account ``eit`` (ask a grown up for the admin account passw
 ```
 sudo adduser newuser
 ```
-N.B this was previously `useradd' but that creates problems with tab and uparrow etc.!
+N.B this was previously `useradd` but that creates problems with tab and uparrow etc.!
 
 
 set password for this user, and leave all other fields empty if you want
