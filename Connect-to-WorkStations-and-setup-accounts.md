@@ -18,9 +18,9 @@ All commands shown are entered through this putty session.
 ### Create user account
 Login into the admin account ``eit`` (ask a grown up for the admin account password) and make a new account with name _newuser_ based on [this](https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-an-ubuntu-14-04-vps)
 ```
-sudo useradd newuser
+sudo adduser newuser
 ```
-N.B this was previously `adduser` but that creates problems with tab and uparrow etc.!
+N.B this was previously `useradd' but that creates problems with tab and uparrow etc.!
 
 
 set password for this user, and leave all other fields empty if you want
